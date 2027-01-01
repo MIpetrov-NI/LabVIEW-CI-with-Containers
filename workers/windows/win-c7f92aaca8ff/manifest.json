@@ -10,9 +10,9 @@
   "worker_layer": "repo-vipc-layer",
   "copied_from_base": false,
   "image_ref": "ghcr.io/mipetrov-ni/labview-ci-with-containers-labview:win-c7f92aaca8ff",
-  "build_date": "2026-12-01T23:29:30Z",
+  "build_date": "2027-01-01T13:31:58Z",
   "git_sha": "48c821bb0ea20fbdd4fb4216af1b9b0302a26e5c",
-  "run_url": "https://github.com/MIpetrov-NI/LabVIEW-CI-with-Containers/actions/runs/46758195965",
+  "run_url": "https://github.com/MIpetrov-NI/LabVIEW-CI-with-Containers/actions/runs/53136943630",
   "vipc": [
     {
       "file": "antidoc.vipc",
